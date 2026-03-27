@@ -11,7 +11,6 @@ A Machine Learning-based desktop application built using Tkinter that predicts t
 
 ##  ML Model
 - Algorithm: Logistic Regression
-- Accuracy: ~ (your printed accuracy)
 
 ##  Tech Stack
 - Python
